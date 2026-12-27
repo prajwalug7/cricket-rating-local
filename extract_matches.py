@@ -2,20 +2,10 @@ import time
 from playwright.sync_api import sync_playwright
 
 SOURCE_URLS = [
-    "https://cricheroes.com/team-profile/10338874/engrace2-challengers/matches",
-    "https://cricheroes.com/team-profile/9630269/engrace-challengers/matches",
-    "https://cricheroes.com/team-profile/10338910/engrace2-fighters/matches",
-    "https://cricheroes.com/team-profile/10844705/engracious-xi/matches",
     "https://cricheroes.com/team-profile/14525278/guns-in-fire-gif/matches",
     "https://cricheroes.com/team-profile/11200343/hurricanes/matches",
     "https://cricheroes.com/team-profile/11054847/meteors/matches",
-    "https://cricheroes.com/team-profile/10518804/mighty-mavericks/matches",
-    "https://cricheroes.com/team-profile/10472980/power-rangers-engrace-2/matches",
-    "https://cricheroes.com/team-profile/14522401/willow-warriors/matches",
     "https://cricheroes.com/tournament/2184056/trident-trophy-2026/matches/past-matches",
-    "https://cricheroes.com/tournament/1780699/engrace-premier-league-season-ii-2026/matches/past-matches",
-    "https://cricheroes.com/tournament/1555560/engrace-premier-league-season-i/matches/past-matches",
-    "https://cricheroes.com/tournament/2341278/bacg-christmas-cup-2026/matches/past-matches",
     # Add more tournament or team URLs here
 ]
 
