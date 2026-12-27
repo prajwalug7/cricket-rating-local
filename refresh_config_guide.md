@@ -1,4 +1,4 @@
-# Engrace Cricket Club — Weekly Refresh & Config Guide
+# Cricket Club — Weekly Refresh & Config Guide
 
 ## Weekly Refresh Flow
 
@@ -96,21 +96,9 @@ The leaderboard displays rank movement indicators next to each player's rank in 
 
 ```python
 ALLOWED_TEAMS = [
-    "engrace challengers",
-    "engrace knight riders",
-    "engrace2 challengers",
-    "engrace2 fighters",
-    "power rangers engrace 2",
-    "legends xi",
-    "stormbreakers",
-    "mighty mavericks",
-    "thunder titans",
-    "engracious xi",
     "meteors",
     "dynamos",
-    "engrace dynamos",
     "hurricanes",
-    "panthers",
     "willow warriors",
     "guns in fire (gif)",
     "curse breakers",
