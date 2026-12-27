@@ -1,4 +1,4 @@
-# Engrace Cricket Club — T20 Player Rankings
+# Cricket Club — T20 Player Rankings
 
 Automated pipeline that scrapes match scorecards from CricHeroes, deduplicates players strictly by their unique `Player_ID`, calculates ICC-style T20 ratings with time decay, and generates a mobile-friendly HTML leaderboard (`leaderboard.html`).
 
